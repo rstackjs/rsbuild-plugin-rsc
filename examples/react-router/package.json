@@ -11,17 +11,17 @@
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^7.18.5",
+    "react-router": "^7.18.8",
     "react-server-dom-rspack": "0.1.1"
   },
   "devDependencies": {
-    "@rsbuild/core": "^2.3.2",
+    "@rsbuild/core": "^2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
     "@types/express": "^5.0.6",
-    "@types/node": "^25.9.9",
+    "@types/node": "^25.9.13",
     "@types/webpack-env": "^1.18.8",
     "express": "^5.3.0",
     "rsbuild-plugin-rsc": "workspace:*",
-    "srvx": "^1.0.8"
+    "srvx": "^1.0.11"
   }
 }
